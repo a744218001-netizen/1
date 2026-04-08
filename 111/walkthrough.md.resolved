@@ -1,0 +1,44 @@
+# 2026 未來之森：活動介紹頁面開發成果
+
+我已完成「2026 未來之森：數位藝術與永續跨界展」的活動介紹頁面開發。該頁面採用現代、高端的深色模式設計，並結合了流暢的互動體驗與響應式排版。
+
+## 計畫執行摘要
+
+- **設計風格**：採用 `#0F172A` 深藍背景，搭配 `10B981` 自然綠強調色，營造科技與環保共生的氛圍。
+- **高品質影像**：使用 AI 產生了一張 8K 解析度的「未來森林」英雄區背景圖，視覺衝擊力強。
+- **互動功能**：
+    - 導覽列平滑捲動 (Smooth Scroll)。
+    - 捲動觸發的元素浮現動畫 (Scroll Reveal)。
+    - 結構化垂直時間軸，展示活動場次。
+- **響應式設計**：完美適配桌面端與行動端（手機/平板）。
+
+## 成果展示
+
+### 1. 英雄畫布與標語 (Hero Section)
+提供了吸睛的標語與清晰的行動呼籲 (CTA) 按鈕。
+
+![手機版 Hero 區域佈局](/C:/Users/User/.gemini/antigravity/brain/7e4c7c14-a3f7-41f1-a6fb-53ae78c08e2b/mobile_hero_section_1775628583254.png)
+
+### 2. 活動流程 (Timeline)
+採用結構化的時間軸設計，方便使用者快速掌握場次資訊。
+
+![活動流程時間軸](/C:/Users/User/.gemini/antigravity/brain/7e4c7c14-a3f7-41f1-a6fb-53ae78c08e2b/timeline_section_1775628544264.png)
+
+### 3. 地點資訊與 Google 地圖
+嵌入了正確的 台北松山文化園區 地圖，並提供詳細的地點與連絡連結。
+
+> [!TIP]
+> 地圖連結已更新為最新版本，確保在所有瀏覽器中皆能正確顯示。
+
+## 錄影巡禮 (Web Walkthrough)
+
+您可以透過下方錄影查看頁面的完整互動效果：
+
+![網頁互動錄影](/C:/Users/User/.gemini/antigravity/brain/7e4c7c14-a3f7-41f1-a6fb-53ae78c08e2b/view_future_forest_page_1775628383446.webp)
+
+## 檔案清單
+
+- [index.html](file:///C:/Users/User/.gemini/antigravity/brain/7e4c7c14-a3f7-41f1-a6fb-53ae78c08e2b/index.html) - 主頁面結構
+- [style.css](file:///C:/Users/User/.gemini/antigravity/brain/7e4c7c14-a3f7-41f1-a6fb-53ae78c08e2b/style.css) - 視覺樣式與動畫
+- [script.js](file:///C:/Users/User/.gemini/antigravity/brain/7e4c7c14-a3f7-41f1-a6fb-53ae78c08e2b/script.js) - 互動邏輯
+- [hero_future_forest_1775628353166.png](file:///C:/Users/User/.gemini/antigravity/brain/7e4c7c14-a3f7-41f1-a6fb-53ae78c08e2b/hero_future_forest_1775628353166.png) - AI 生成英雄背景圖
